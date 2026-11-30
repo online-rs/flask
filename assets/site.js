@@ -5,7 +5,7 @@ const SITE = {
   nome: "Advogado Online",
   advogado: "Dr. Seu Nome",          // nome que aparece no rodapé
   oab: "OAB/UF 000.000",             // número da OAB
-  whatsapp: "5551999999999",         // DDI + DDD + número, só dígitos
+  whatsapp: "5551993525391",         // DDI + DDD + número, só dígitos
   email: "contato@seudominio.com.br",
   cidade: "Atendimento online em todo o Brasil",
 };
